@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IT Academy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">IT<span>Academy</span></div>
+    <ul class="nav-links">
+      <li><a href="#home">Esas</a></li>
+      <li><a href="#courses">Kurslar</a></li>
+    </ul>
+  </nav>
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="hero-tag">Ugura bizimle addimlayin!</p>
+      <h1>Kariyerani<br /><span>Qur</span></h1>
+      <p class="hero-desc">
+        Burada siz "Sebeke", "Kiber Tehlukesizlik", "Data Analitika", "Web developer" kurslarina qeydiyyatdan kece bilersiniz.
+      </p>
+      <a href="#courses" class="btn-primary">Kursa basla</a>
+    </div>
+    <div class="hero-grid"></div>
+  </section>
+  <section class="register-section" id="register">
+    <h2>Akademiyaya Basla</h2>
+    <p class="section-sub">Qeydiyyatdan kec ve pulsuz oyren!</p>
+    <form class="register-form" id="registerForm">
+      <div class="form-group">
+        <label for="Name">Ad</label>
+        <input type="text" id="Name" placeholder="Adinizi daxil edin" required />
+      </div>
+      <div class="form-group">
+        <label for="Email">Email</label>
+        <input type="email" id="Email" placeholder="numune@google.com" required />
+      </div>
+      <div class="form-group">
+        <label for="Password">Sifre</label>
+        <input type="password" id="Password" placeholder="Sifrenizi daxil edin" required />
+      </div>
+      <button type="submit" class="btn-primary">Tesdiq et</button>
+    </form>
+  </section>
+  <section class="courses-section" id="courses">
+    <h2>Kurslarimiz</h2>
+    <p class="section-sub">Size uygun olan kurslari sece bilersiniz</p>
+    <div class="courses-grid">
+      <div class="course-card">
+        <div class="card-icon">&#128246;</div>
+        <h3>Sebeke</h3>
+        <p>
+          Komputerlerin nece islediyini, elaqe yaratdigini oyrenin. TCP/IP protokollari, kabeller, routerler, switchleri ve qurasdirmagi oyrenin.
+        </p>
+        <button class="btn-outline" onclick="etrafli('Sebeke')">Daha etrafli</button>
+      </div>
+      <div class="course-card">
+        <div class="card-icon">&#128737;</div>
+        <h3>Kiber Tehlukesizlik</h3>
+        <p>
+          Sistemleri hucumlardan qoruyun. Hakerliyi, Firewallari basa dusmek, sifreleme ve tehlukesizliye aid daha etrafli oyrenin.
+        </p>
+        <button class="btn-outline" onclick="etrafli('Kiber Tehlukesizlik')">Daha etrafli</button>
+      </div>
+      <div class="course-card">
+        <div class="card-icon">&#127760;</div>
+        <h3>Web Developer</h3>
+        <p>
+          Sifirdan veb saytlar ve veb proqramlar yaradin. HTML, CSS, Java Script oyrenin. Layiheler yaradin. 
+        </p>
+        <button class="btn-outline" onclick="etrafli('Web Developer')">Daha etrafli</button>
+      </div>
+      <div class="course-card">
+        <div class="card-icon">&#128202;</div>
+        <h3>Data Analitika</h3>
+        <p>
+          SQL, Python esaslarini ve melumatlarin aydin ve pesekar sekilde vizuallasdirilmasini oyrenin.
+        </p>
+        <button class="btn-outline" onclick="etrafli('Data Analitika')">Daha etrafli</button>
+      </div>
+    </div>
+  </section>
+  <footer class="footer">
+    <p>&copy; 2025 IT Academy. Butun huquqlar qorunur.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
