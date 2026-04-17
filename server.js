@@ -46,7 +46,7 @@ app.post('/register', (req, res) => {
     return res.json({ message: "Xanalar bosdur" });
   }
 
-  // SQL sorğusu (user əlavə etmək üçün)
+  // SQL sorğusu (user əlavə etmək üçün) - TEHLUKESIZ
   const sql = `INSERT INTO users (name, email, password) VALUES (?, ?, ?)`;
 
   // Database-ə yazırıq
@@ -62,6 +62,33 @@ app.post('/register', (req, res) => {
     res.json({ message: "Qeydiyyat oldu" });
   });
 });
+
+
+/* TEHLUKELI VERSIYA (SQL INJECTION)
+
+app.post('/register-unsafe', (req, res) => {
+
+  const { name, email, password } = req.body;
+
+  if (!name || !email || !password) {
+    return res.json({ message: "Xanalar bosdur" });
+  }
+
+  //  TEHLUKELI: Istifadeci inputu birbasa SQL-e daxil edilir
+  const sql = `INSERT INTO users (name, email, password) 
+               VALUES ('${name}', '${email}', '${password}')`;
+
+  db.run(sql, function (err) {
+
+    if (err) {
+      console.log(err);
+      return res.json({ message: "Xeta bas verdi" });
+    }
+
+    res.json({ message: "Qeydiyyat oldu" });
+  });
+});
+*/
 
 // Serveri işə salırıq
 app.listen(PORT, () => {
